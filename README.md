@@ -16,6 +16,12 @@ The database supports a platform where customers can book services such as:
 
 Staff availability, booking status, and historical records are maintained with proper relational constraints.
 
+## Interface Preview
+
+<p align="center">
+  <img src="login-page.png" width="700">
+</p>
+
 ## Database Design
 
 The schema was built in MySQL (MariaDB) and includes the following core entities:
